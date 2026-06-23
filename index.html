@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MyBuddy powered by LeafLock | Medicinal Cannabis Pharmacy Finder</title>
+  <link rel="icon" type="image/png" href="leaflock-logo.png" />
 
   <!-- Map libraries are loaded by CDN; pharmacy data is embedded below, so no external JSON is needed. -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -51,10 +52,11 @@
     }
     .logo {
       width: 48px; height: 48px; border-radius: 16px;
-      background: linear-gradient(135deg, #dcfce7, #86efac 42%, #16a34a);
-      color: #052e16; display: grid; place-items: center; font-weight: 1000;
+      object-fit: cover;
+      display: block;
+      background: #000;
       box-shadow: 0 16px 35px rgba(34,197,94,.35);
-      letter-spacing: -.06em;
+      border: 1px solid rgba(134,239,172,.25);
     }
     .brand h1 { font-size: 28px; line-height: .98; margin: 0; letter-spacing: -.05em; }
     .brand p { margin: 5px 0 0; color: var(--muted); font-size: 13px; }
@@ -342,7 +344,7 @@
   <div class="app">
     <aside class="sidebar">
       <div class="brand">
-        <div class="logo">MB</div>
+        <img class="logo" src="leaflock-logo.png" alt="LeafLock" width="48" height="48" />
         <div>
           <h1>MyBuddy</h1>
           <p>powered by LeafLock</p>
